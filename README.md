@@ -1,6 +1,10 @@
 # RuleMango
 RuleMango is an Android port to browse rule34.xxx fast and easy, even on old Android devices. (Like Honeycomb, ICS, Jelly Bean, KitKat)
 
+Old versions: Honeycomb and up
+Current versions (1.1.11.14+): Ice Cream Sandwich (4.0) and up
+Así
+
 Search posts by tags, view comments, and download images directly to your gallery.
 
 Features:
